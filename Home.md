@@ -1,5 +1,5 @@
 # Week One
- ##Terminology
+##Terminology
  * Epochs: Specific time  windows that are chosen from a continuous time signal. Epochs are the result of clean data, sans artifacts.
  * Artifacts: Any other electrical signals NOT produced by the brain. The most common sources of artifacts are ocular and muscular. 
  * Evoked Potential: electrical activity of the brain in response to a stimulus. 
